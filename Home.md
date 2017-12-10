@@ -9,9 +9,11 @@ A helper library to easily implement Volley library for network calls and make V
 
 To use this library in your android project, just simply add the following dependency into your build.gradle
 
+```gralde
 dependencies {
     compile 'com.dmax.android_volley_helper:android-volley-helper:1.0.0'
 }
+```
 
 # Usage
 Create a Class which extends `VolleyContentHandler`.
