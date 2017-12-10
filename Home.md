@@ -14,10 +14,10 @@ dependencies {
 }
 
 # Usage
-To use this library create a Class which extends VolleyContentHandler.
-
+Create a Class which extends `VolleyContentHandler`.
+Write a `getInstance` method and a private constructor
 for example:
-````
+```java
 	package com.dmax.volleyhelperexample;
 
 	import com.dmax.android_volley_helper.VolleyContentHandler;
@@ -89,4 +89,4 @@ for example:
 
 	}
 
-````
+```
