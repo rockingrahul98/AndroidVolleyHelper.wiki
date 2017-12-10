@@ -1,5 +1,5 @@
 # Android Volley Helper
-A helper library to easily implement Volley library for network calls and make VolleyStringRequest very efficiently in few steps.
+A helper library to easily implement [Volley](https://developer.android.com/training/volley/index.html) library for network calls and make VolleyStringRequest very efficiently in few steps.
 
 # Version
 
@@ -7,13 +7,13 @@ A helper library to easily implement Volley library for network calls and make V
 
 # Installation
 
-To use this library in your android project, just simply add the following dependency into your build.gradle
+To use this library in your Android project, just simply add the following dependency into your build.gradle
 
-```gralde
+```android
 dependencies {
     compile 'com.dmax.android_volley_helper:android-volley-helper:1.0.0'
-}
-```
+```}
+
 
 # Usage
 Create a Class which extends `VolleyContentHandler`.
